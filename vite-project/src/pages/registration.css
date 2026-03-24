@@ -1,0 +1,81 @@
+.container {
+    background: #02011a;
+    background: linear-gradient(180deg,rgb(22, 22, 22) 0%, rgb(63, 68, 65) 68%, rgb(79, 92, 81) 100%);
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(42, 42, 48);
+    }
+  
+  .line-item{
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content:flex-end; 
+      flex-direction: column;
+      padding: 3px;
+      background-color: rgb(0, 0, 0); 
+      border-radius: 20px;
+      margin: 10px 20px;
+      cursor: pointer; 
+  }
+  
+  .login{
+     height: 50px;
+    width: 220px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    justify-content: center;
+    border-radius: 15px;
+    
+  }
+  
+  .Password{
+     height: 50px;
+    width: 220px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    justify-content: center;
+    border-radius: 15px;
+  }
+  
+  .niz_block{
+    height: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 15px;
+    
+  }
+  .Log_in{
+    height: 50px;
+    width: 100px;
+    background-color: #606e6c;
+    text-align: center;
+    justify-content: center;
+    border-radius: 15px;
+    margin-right: 20px;
+  }
+  
+  
+  .reg{
+    height: 50px;
+    width: 100px;
+    background-color: #606e6c;
+    text-align: center;
+    justify-content: center;
+    border-radius: 15px;
+  }
+  .line{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
